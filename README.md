@@ -55,3 +55,10 @@ python mpesa_bonus.py
 ## Author
 
 Python Beginner | Data Science, Analytics & AI
+
+
+## Technical Article
+
+I documented my Python learning journey and the concepts covered in this project in the following beginner-friendly technical article:
+
+[Python 101: Your Complete Beginner's Guide from Setup to Running Programs](https://dev.to/victoria_ndei_07224d0b8db/python-101-your-complete-beginners-guide-from-setup-to-running-programs-3ie2)
